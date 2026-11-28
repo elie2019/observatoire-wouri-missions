@@ -1,0 +1,5 @@
+.env
+fiche.env
+session.json
+.venv/
+__pycache__/
